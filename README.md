@@ -1,3 +1,12 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a1b27,100:347DFF&height=250&section=header&text=Hello!%20I'm%20Satish%20Ahirwar&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full%20Stack%20Developer%20%7C%20GenAI%20%7C%20AI%20Enthusiast&descSize=18&descAlignY=55&descAlign=50" width="100%" />
+<!-- Animated Intro -->
+  <a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=347DFF&center=true&vCenter=true&repeat=true&width=650&height=70&lines=Turning+Ideas+Into+Reality;Building+Modern+Web+Applications;Exploring+AI+%26+ML;Always+Learning+%E2%80%A2+Always+Building+%F0%9F%9A%80" alt="Typing SVG" />
+</a>
+</div>
+
+<div align="center">
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/7xw.satish) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:satishraj93023@gmail.com) 
